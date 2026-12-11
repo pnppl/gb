@@ -88,8 +88,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'GET') {
 		<h1><a href=".."><span style="font-weight:bold; color:hotpink">Hot</span> Pixels</a> Gallery</h1>
 		<span style="display:none">Options (requires CSS): </span><!--
 		--><input type="radio" id="size1" value="1" name="size"><label for="size1">1&#215; </label><!--
-		--><input type="radio" id="size2" value="2" name="size" checked><label for="size2">2&#215; </label><!--
-		--><input type="radio" id="size4" value="4" name="size"><label for="size4">4&#215; </label><!--
+		--><input type="radio" id="size2" value="2" name="size"><label for="size2">2&#215; </label><!--
+		--><input type="radio" id="size4" value="4" name="size" checked><label for="size4">4&#215; </label><!--
 		--><input type="radio" id="size8" value="8" name="size"><label for="size8">8&#215; </label><!--
 		--><input type="radio" id="size16" value="16" name="size"><label for="size16">16&#215; </label><!--
 		--><input type="checkbox" id="space" value="space" name="space" checked><label for="space">Space out </label><!--
